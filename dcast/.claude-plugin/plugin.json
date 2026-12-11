@@ -1,0 +1,9 @@
+{
+  "name": "dcast",
+  "version": "0.2.0",
+  "description": "Run live streams, multistream to YouTube/Twitch/Facebook and publish videos on DCAST from Claude. DCAST hosts, transcodes and delivers your video; it does not generate video.",
+  "author": { "name": "DCAST", "url": "https://dcast.pro" },
+  "homepage": "https://dcast.pro/docs/claude-connector",
+  "license": "MIT",
+  "keywords": ["video", "live streaming", "multistream", "rtmp", "srt", "webrtc", "vod", "hosting"]
+}

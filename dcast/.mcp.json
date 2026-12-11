@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "dcast": {
+      "type": "http",
+      "url": "https://api.dcast.pro/mcp"
+    }
+  }
+}
