@@ -347,10 +347,10 @@ running a live broadcast, multistreaming, and publishing a video.
 
 ```
 /plugin marketplace add dcast-tv/dcast-mcp
-/plugin install dcast@dcast-plugins
+/plugin install dcast-mcp@dcast-plugins
 ```
 
-Or from a shell: `claude plugin marketplace add dcast-tv/dcast-mcp`, then `claude plugin install dcast@dcast-plugins`.
+Or from a shell: `claude plugin marketplace add dcast-tv/dcast-mcp`, then `claude plugin install dcast-mcp@dcast-plugins`.
 Then run `/mcp`, choose `dcast` and *Authenticate*. Details: [dcast/README.md](dcast/README.md).
 
 ## Repository contents

@@ -4,6 +4,9 @@ Changes to this repository and to the DCAST MCP server it describes. Dates are U
 
 ## 2026-12-11
 
+### Changed
+- Plugin 0.2.1: the plugin is named `dcast-mcp` (install: `dcast-mcp@dcast-plugins`), shown as DCAST; `plugin.json` names its icon, repository, support, privacy and terms pages.
+
 ### Added
 - `server.json`: the server's entry in the official MCP Registry, version 1.0.2, now pointing at this repository.
 - `SECURITY.md`: how to report a vulnerability, scope and testing rules.

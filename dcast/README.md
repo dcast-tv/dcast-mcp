@@ -10,7 +10,7 @@ walk Claude through the usual jobs: running a live broadcast, multistreaming, an
 
 ```
 /plugin marketplace add dcast-tv/dcast-mcp
-/plugin install dcast@dcast-plugins
+/plugin install dcast-mcp@dcast-plugins
 ```
 
 ## What you need
