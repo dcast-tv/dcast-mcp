@@ -8,10 +8,8 @@ walk Claude through the usual jobs: running a live broadcast, multistreaming, an
 
 ## Install
 
-```
-/plugin marketplace add dcast-tv/dcast-mcp
-/plugin install dcast-mcp@dcast-plugins
-```
+This package is published through plugin directories. The server alone connects to any agent by its URL,
+`https://api.dcast.pro/mcp`; setup for each agent: [README](../README.md#connect-your-agent).
 
 ## What you need
 

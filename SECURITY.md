@@ -16,7 +16,7 @@ Include enough detail for us to reproduce the issue: the request or tool call, w
 - The DCAST MCP server at `https://api.dcast.pro/mcp`, its OAuth sign-in and its protected resource metadata
   (`https://api.dcast.pro/.well-known/oauth-protected-resource/mcp`)
 - The DCAST Partner API it calls (`https://api.dcast.pro/api/v1`)
-- The files in this repository: the Claude Code plugin, its skills and the server configuration they point at
+- The files in this repository: the plugin package in `dcast/`, its skills and the server configuration they point at
 
 Particularly relevant to an MCP server: a tool reaching data outside the access the user granted, a stream key or
 another secret appearing in a tool answer without `reveal_stream_key`, a delete succeeding without the delete

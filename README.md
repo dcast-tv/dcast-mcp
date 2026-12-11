@@ -3,7 +3,6 @@
 **Let your AI agent run live streams, multistream, host videos and put players on websites, on your own
 [DCAST](https://dcast.pro) account.**
 
-[![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?style=flat-square)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=DCAST&connectorUrl=https%3A%2F%2Fapi.dcast.pro%2Fmcp)
 [![MCP Registry](https://img.shields.io/badge/MCP_Registry-pro.dcast%2Fdcast-0A66C2?style=flat-square)](https://registry.modelcontextprotocol.io/v0.1/servers?search=pro.dcast)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
 
@@ -29,7 +28,6 @@ video.
 - [Recipes](#recipes)
 - [Sign-in and permissions](#sign-in-and-permissions)
 - [Security and privacy](#security-and-privacy)
-- [Claude Code plugin](#claude-code-plugin)
 - [Support](#support)
 
 ## Connect your agent
@@ -54,7 +52,7 @@ your DCAST account under API keys; never paste it into a chat.
 <details>
 <summary><b>Claude</b> (claude.ai, Desktop, mobile)</summary>
 
-Click **Add to Claude** above, or open *Customize → Connectors*, select *Add*, then *Add custom connector*, name it
+Open *Customize → Connectors*, select *Add*, then *Add custom connector*, name it
 `DCAST` and paste `https://api.dcast.pro/mcp`. Claude opens the DCAST sign-in page when it first needs your account.
 </details>
 
@@ -65,8 +63,7 @@ Click **Add to Claude** above, or open *Customize → Connectors*, select *Add*,
 claude mcp add --transport http --scope user dcast https://api.dcast.pro/mcp
 ```
 
-Then run `/mcp`, choose `dcast` and *Authenticate*. Or install the [plugin](#claude-code-plugin) from this repository,
-which adds three skills as well.
+Then run `/mcp`, choose `dcast` and *Authenticate*.
 </details>
 
 <details>
@@ -340,26 +337,12 @@ Twelve step-by-step recipes, offered as MCP prompts, as MCP resources (`dcast://
 Privacy policy: [dcast.pro/privacy](https://dcast.pro/privacy) · Platform security:
 [dcast.pro/security](https://dcast.pro/security) · Reporting a vulnerability: [SECURITY.md](SECURITY.md)
 
-## Claude Code plugin
-
-This repository is also a Claude Code plugin marketplace. The `dcast` plugin adds the server and three skills:
-running a live broadcast, multistreaming, and publishing a video.
-
-```
-/plugin marketplace add dcast-tv/dcast-mcp
-/plugin install dcast-mcp@dcast-plugins
-```
-
-Or from a shell: `claude plugin marketplace add dcast-tv/dcast-mcp`, then `claude plugin install dcast-mcp@dcast-plugins`.
-Then run `/mcp`, choose `dcast` and *Authenticate*. Details: [dcast/README.md](dcast/README.md).
-
 ## Repository contents
 
 | Path | What it is |
 |---|---|
 | `server.json` | The server's entry in the official MCP Registry (`pro.dcast/dcast`) |
-| `.claude-plugin/marketplace.json` | Claude Code plugin marketplace |
-| `dcast/` | The Claude Code plugin: `.mcp.json`, three skills, its own README |
+| `dcast/` | Plugin package for agent plugin directories: `.mcp.json`, three skills, its own README |
 | `SECURITY.md` | How to report a vulnerability |
 | `CHANGELOG.md` | Changes to this repository and the connector |
 

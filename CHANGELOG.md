@@ -5,6 +5,7 @@ Changes to this repository and to the DCAST MCP server it describes. Dates are U
 ## 2026-12-11
 
 ### Changed
+- The repository root is the connector for every agent: the Claude Code marketplace file (`.claude-plugin/`) left the root and the README no longer leads with one agent. Connect any agent by the URL; the `dcast/` plugin package stays.
 - Plugin 0.2.1: the plugin is named `dcast-mcp` (install: `dcast-mcp@dcast-plugins`), shown as DCAST; `plugin.json` names its icon, repository, support, privacy and terms pages.
 
 ### Added
