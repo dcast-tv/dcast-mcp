@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "pro.dcast/dcast",
+  "title": "DCAST",
+  "description": "Live streams, multistreaming, video hosting and embeddable players on your own DCAST account.",
+  "repository": {
+    "url": "https://github.com/dcast-tv/dcast-mcp",
+    "source": "github"
+  },
+  "version": "1.0.2",
+  "websiteUrl": "https://dcast.pro",
+  "icons": [
+    {
+      "src": "https://dcast.pro/favicon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.dcast.pro/mcp"
+    }
+  ]
+}

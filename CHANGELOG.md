@@ -1,0 +1,38 @@
+# Changelog
+
+Changes to this repository and to the DCAST MCP server it describes. Dates are UTC.
+
+## 2026-12-11
+
+### Added
+- `server.json`: the server's entry in the official MCP Registry, version 1.0.2, now pointing at this repository.
+- `SECURITY.md`: how to report a vulnerability, scope and testing rules.
+- `LICENSE` at the repository root (MIT, the same text as `dcast/LICENSE`).
+- `CHANGELOG.md`.
+
+### Changed
+- `README.md` covers every supported agent: Claude, Claude Code, Cursor, Codex, OpenCode, Gemini CLI, Google
+  Antigravity and any other MCP client, with the exact setup for each, example requests, all 51 tools grouped by
+  area, the 12 recipes, sign-in and permissions, and security and privacy.
+
+## 2026-12-10
+
+### Changed
+- Claude Code plugin `dcast` 0.2.0: the README lists all 51 tools and the 12 recipes offered as MCP prompts and
+  resources; skills name a software or hardware encoder instead of one product.
+
+## 2026-11-14
+
+### Server
+- New tools `ask_paid_tier` and `get_paid_tier_status`: the agent asks the account owner to create a paid
+  subscription tier, and the owner approves it in one click on a DCAST page.
+
+## 2026-11-10
+
+### Server
+- MCP Registry entry `pro.dcast/dcast` 1.0.1.
+
+## 2026-10-25
+
+### Server
+- First MCP Registry entry `pro.dcast/dcast` 1.0.0: remote server `https://api.dcast.pro/mcp`, Streamable HTTP.
