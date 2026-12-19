@@ -79,10 +79,25 @@ no payment tools and no tool that sends an arbitrary request: only documented DC
 
 - It runs no local code, hooks or scripts. It contains three skill files and one remote MCP server entry (`.mcp.json`)
   pointing at `https://api.dcast.pro/mcp`.
+- One-time setup, only for a website that must call DCAST from its own server: Claude shows you the DCAST site connector
+  command and runs it in the website's project folder only after you say yes. The command downloads the fixed version
+  `https://api.dcast.pro/api/v1/agent/site-connect-1.0.0.mjs` and checks its SHA-256
+  `6c9f1dc112426c5e7c67ddb311119e1d1a5422bf370547cff044fb23c0a5b2ea` (`sha256sum -c`, on macOS `shasum -a 256 -c`)
+  before `node` runs it. Nothing is downloaded or run in any other case, and never from a hook.
 - When Claude calls a tool, the tool's arguments (for example a video title or a stream id) and your access token are sent
   to `https://api.dcast.pro/mcp`, which passes them to the DCAST Partner API. Nothing else from your conversation is sent.
 - Video files are never sent through Claude: an upload goes from your computer straight to the upload link DCAST gives,
   and an import is downloaded by DCAST from the link you provide.
+
+## Recording and the people in it
+
+- A live broadcast is kept as a recording on its stream card unless recording is off for that card, and a room host can
+  record a meeting. Everyone who watches a broadcast sees the people on camera in it.
+- While a room is broadcast, everyone in it sees an On Air label. DCAST does not yet show room participants that a
+  recording is running.
+- So before `start_stream`, `start_room` or turning a room's recording on, Claude reminds you that the broadcast or
+  meeting is recorded and that you must tell your guests and room participants first.
+- Viewers are not recorded.
 
 ## Privacy Policy
 

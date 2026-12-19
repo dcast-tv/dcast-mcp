@@ -2,6 +2,11 @@
 
 Changes to this repository and to the DCAST MCP server it describes. Dates are UTC.
 
+## 2026-12-19
+
+### Changed
+- Plugin 0.2.2: the plugin README states the one-time site connector setup (pinned version and SHA-256, run only after you say yes) and adds "Recording and the people in it".
+
 ## 2026-12-11
 
 ### Changed
