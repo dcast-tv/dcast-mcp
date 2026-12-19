@@ -4,6 +4,9 @@ Changes to this repository and to the DCAST MCP server it describes. Dates are U
 
 ## 2026-12-19
 
+### Added
+- `gemini-extension.json`: the repository installs as a Gemini CLI extension (`gemini extensions install https://github.com/dcast-tv/dcast-mcp`), remote server `https://api.dcast.pro/mcp`.
+
 ### Changed
 - Plugin 0.2.2: the plugin README states the one-time site connector setup (pinned version and SHA-256, run only after you say yes) and adds "Recording and the people in it".
 

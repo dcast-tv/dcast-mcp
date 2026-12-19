@@ -1,0 +1,11 @@
+{
+  "name": "dcast-mcp",
+  "version": "1.0.2",
+  "description": "Live streams, multistreaming, video hosting and embeddable players on your own DCAST account.",
+  "mcpServers": {
+    "dcast": {
+      "type": "http",
+      "url": "https://api.dcast.pro/mcp"
+    }
+  }
+}
