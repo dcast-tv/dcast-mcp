@@ -1,0 +1,21 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "dcast",
+  "displayName": "DCAST",
+  "version": "0.2.2",
+  "description": "Run live streams, multistream to YouTube, Twitch and more, host videos and get embeddable players on your own DCAST account.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Create a private live stream called Weekly show and give me the RTMP settings",
+    "Forward my live stream to YouTube and Twitch",
+    "Import this video from a link and give me the embed code for my website"
+  ],
+  "author": {
+    "name": "DCAST",
+    "url": "https://dcast.pro"
+  },
+  "homepage": "https://dcast.pro/docs/ai-agent-video-hosting",
+  "repository": "https://github.com/dcast-tv/dcast-mcp",
+  "license": "MIT",
+  "keywords": ["video", "live-streaming", "multistreaming", "video-hosting", "rtmp", "srt", "webrtc", "embed"]
+}
