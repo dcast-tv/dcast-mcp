@@ -5,6 +5,7 @@
 
 [![MCP Registry](https://img.shields.io/badge/MCP_Registry-pro.dcast%2Fdcast-0A66C2?style=flat-square)](https://registry.modelcontextprotocol.io/v0.1/servers?search=pro.dcast)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/dcast-tv/dcast-mcp)
 
 ```
 https://api.dcast.pro/mcp
