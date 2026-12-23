@@ -84,6 +84,11 @@ no payment tools and no tool that sends an arbitrary request: only documented DC
   `https://api.dcast.pro/api/v1/agent/site-connect-1.0.0.mjs` and checks its SHA-256
   `6c9f1dc112426c5e7c67ddb311119e1d1a5422bf370547cff044fb23c0a5b2ea` (`sha256sum -c`, on macOS `shasum -a 256 -c`)
   before `node` runs it. Nothing is downloaded or run in any other case, and never from a hook.
+  The key it sets up is a DCAST key for that one website: after you click Allow, DCAST (`api.dcast.pro`) issues it to the
+  connector, which writes it to `.env.local` in that project and adds the file to `.gitignore`. The command Claude shows
+  sends it to nobody else, and the key does not pass through the conversation.
+- To restream, DCAST needs the stream key of each platform you choose (for example YouTube). You give that key yourself;
+  Claude passes it only to DCAST (`create_restream`), and DCAST uses it only to send your stream to that platform.
 - When Claude calls a tool, the tool's arguments (for example a video title or a stream id) and your access token are sent
   to `https://api.dcast.pro/mcp`, which passes them to the DCAST Partner API. Nothing else from your conversation is sent.
 - Video files are never sent through Claude: an upload goes from your computer straight to the upload link DCAST gives,

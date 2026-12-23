@@ -2,6 +2,11 @@
 
 Changes to this repository and to the DCAST MCP server it describes. Dates are UTC.
 
+## 2026-12-23
+
+### Changed
+- Plugin 0.2.3: the plugin README and the multistream skill say whose each key is, who receives it and what it is used for.
+
 ## 2026-12-19
 
 ### Added

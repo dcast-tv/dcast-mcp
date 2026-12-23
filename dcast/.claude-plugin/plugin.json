@@ -1,7 +1,7 @@
 {
   "name": "dcast-mcp",
   "displayName": "DCAST",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "description": "Run live streams, multistream to YouTube/Twitch/Facebook and publish videos on DCAST from Claude. DCAST hosts, transcodes and delivers your video; it does not generate video.",
   "author": {
     "name": "DCAST",
